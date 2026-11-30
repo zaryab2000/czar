@@ -25,15 +25,15 @@
     "@czar/logging": "workspace:*",
     "@czar/schemas": "workspace:*",
     "@czar/vault-client": "workspace:*",
-    "drizzle-orm": "0.41.0",
-    "ponder": "0.18.2",
-    "viem": "2.57.7"
+    "drizzle-orm": "0.45.4",
+    "ponder": "0.18.9",
+    "viem": "2.58.4"
   },
   "devDependencies": {
-    "@electric-sql/pglite": "0.2.13",
+    "@electric-sql/pglite": "0.6.0",
     "@types/pg": "8.23.1",
     "ajv": "8.20.0",
-    "hono": "4.13.13",
+    "hono": "4.13.21",
     "pg": "8.23.1"
   }
 }
