@@ -28,13 +28,13 @@
     "@czar/hashing": "workspace:*",
     "@czar/schemas": "workspace:*",
     "@czar/vault-client": "workspace:*",
-    "next": "16.4.2",
+    "next": "16.4.6",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "viem": "2.57.7"
+    "viem": "2.58.4"
   },
   "devDependencies": {
-    "@playwright/test": "1.64.1",
+    "@playwright/test": "1.65.1",
     "@types/react": "19.3.0",
     "@types/react-dom": "19.3.0"
   }

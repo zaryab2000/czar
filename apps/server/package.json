@@ -34,12 +34,12 @@
     "@czar/signer": "workspace:*",
     "@czar/vault-client": "workspace:*",
     "@czar/x402": "workspace:*",
-    "@noble/curves": "1.9.1",
+    "@noble/curves": "2.4.0",
     "ajv": "8.20.0",
     "cbor": "10.0.12",
-    "hono": "4.13.13",
+    "hono": "4.13.21",
     "pg": "8.23.1",
-    "viem": "2.57.7"
+    "viem": "2.58.4"
   },
   "devDependencies": {
     "@types/pg": "8.23.1"
