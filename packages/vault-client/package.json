@@ -16,6 +16,6 @@
   },
   "dependencies": {
     "@czar/hashing": "workspace:*",
-    "viem": "2.57.7"
+    "viem": "2.58.8"
   }
 }
