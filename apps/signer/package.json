@@ -23,9 +23,9 @@
     "@czar/logging": "workspace:*",
     "@czar/schemas": "workspace:*",
     "@czar/vault-client": "workspace:*",
-    "@napi-rs/keyring": "2.1.1",
+    "@napi-rs/keyring": "2.1.2",
     "pg": "8.23.1",
-    "viem": "2.57.7"
+    "viem": "2.58.8"
   },
   "devDependencies": {
     "@types/pg": "8.23.1"
